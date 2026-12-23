@@ -22,13 +22,11 @@
 
 <img align="right" src="./astronaut.png" width="280" alt="Developer Illustration"/>
 
-I'm a Systems Engineer from Universidad de Córdoba (Montería, Colombia), graduated in July 2026 and focused on full-stack development.
+I'm a Systems Engineer from Universidad de Córdoba (Montería, Colombia), graduated in July 2026 and focused on full-stack and backend development.
 
-I work with a planning-first approach: I document requirements and design the architecture before writing code, then turn that groundwork into real, working applications.
+I work with a planning-first approach: I document requirements and design the architecture before writing code, then turn that groundwork into working applications. I use AI tools during implementation and always verify the code they generate.
 
-I completed a 120-hour **Diplomado en Desarrollo de Aplicaciones Web con Herramientas Cloud** (Unicordoba, 2026).
-
-My goal is to keep learning, build useful software, and grow into a well-rounded engineer who creates reliable solutions.
+I'm also building my cybersecurity background through Google's Cybersecurity Analyst program.
 
 <br clear="right"/>
 
@@ -41,10 +39,10 @@ Hydration-tracking PWA with an AI assistant powered by the Groq API and push not
 
 ### 🎯 [flexgoal](https://github.com/veksir/flexgoal)
 Goal-tracking mobile app with weekly and daily views.
-**Stack:** React Native, Expo
+**Stack:** React Native, Expo, TypeScript, SQLite
 
 ### ✈️ [Airport Staffing Calculator](https://github.com/veksir/dimensionamiento-personal-aeropuerto)
-Tool that calculates the staff required per day and station from a flight itinerary spreadsheet, and generates result spreadsheets plus an HTML dashboard. Packaged as a Windows executable for non-technical users. Tested with real itineraries covering 55 stations.
+Automates the daily calculation of check-in and gate staff from flight itineraries in Excel, producing Excel reports and an HTML dashboard. Handles itineraries of up to 55 stations and ships as a Windows executable, with no Python installation required.
 **Stack:** Python, Excel, HTML
 
 ### 🧾 [SIGSA](https://github.com/veksir/sigsa)
@@ -55,21 +53,29 @@ Management system for an auto repair shop.
 Team project at Unicordoba for automated attendance tracking. My role focused on functional testing.
 **Stack:** React, Node.js, MongoDB, Docker
 
+<h2 align="center">📜 Certifications</h2>
+
+- **Connect and Protect: Networks and Network Security**, Google (Coursera), Dec 2026
+- **Play It Safe: Manage Security Risks**, Google (Coursera), Nov 2026
+- **Foundations of Cybersecurity**, Google (Coursera), Nov 2026
+- **Cybersecurity Analyst Program**, Google (Coursera), in progress
+- **Diploma in Web Application Development with Cloud Tools** (120 hours), Universidad de Córdoba, 2026
+
 <h2 align="center">💻 Tech Stack</h2>
 
 <p align="center"><b>Languages</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,html,css,php" alt="TypeScript, JavaScript, Python, HTML, CSS, PHP" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,php,go,cpp,java,html,css,bash,powershell" alt="TypeScript, JavaScript, Python, PHP, Go, C++, Java, HTML, CSS, Bash, PowerShell" />
 </p>
 
 <p align="center"><b>Frameworks & Libraries</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind" alt="React, Next.js, Node.js, Express, Tailwind" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,nodejs,express,nestjs,laravel" alt="React, Next.js, Vite, Tailwind CSS, Node.js, Express, NestJS, Laravel" />
 </p>
 
 <p align="center"><b>Databases & Tools</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,sqlite,docker,git,github,vercel" alt="PostgreSQL, MySQL, MongoDB, SQLite, Docker, Git, GitHub, Vercel" />
+  <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,sqlite,rabbitmq,docker,git,github,vercel" alt="PostgreSQL, MySQL, MongoDB, SQLite, RabbitMQ, Docker, Git, GitHub, Vercel" />
 </p>
 
 <h2 align="center">🤝 Connect</h2>
