@@ -22,11 +22,13 @@
 
 <img align="right" src="./astronaut.png" width="280" alt="Developer Illustration"/>
 
-I'm a Systems Engineer from Universidad de Córdoba (Montería, Colombia), graduated in July 2026 and focused on full-stack and backend development.
+I'm a Systems Engineer from Universidad de Córdoba (Montería, Colombia), graduated in July 2026 and focused on full-stack and backend development with React and Node.js/Express.
 
-I work with a planning-first approach: I document requirements and design the architecture before writing code, then turn that groundwork into working applications. I use AI tools during implementation and always verify the code they generate.
+I build and deploy applications end to end: web and mobile interfaces, REST APIs, local-first storage with SQLite and AI service integrations (Gemini, Groq). I've also developed Python tools that automate manual calculations and turn Excel data into reports and dashboards.
 
-I'm also building my cybersecurity background through Google's Cybersecurity Analyst program.
+I work with a planning-first approach: I document requirements and design the architecture before writing code. I use AI tools during implementation, always verify the code they generate, and care about maintainable code, technical audits and clear documentation.
+
+I'm also building my cybersecurity background through Google's Cybersecurity Analyst program, and my goal is to grow into a well-rounded engineer who creates reliable, secure solutions.
 
 <br clear="right"/>
 
